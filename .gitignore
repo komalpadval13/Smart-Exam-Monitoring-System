@@ -1,0 +1,5 @@
+Demo_vid/
+log/
+__pycache__/
+*.pyc
+venv/
